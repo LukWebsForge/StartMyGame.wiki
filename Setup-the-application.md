@@ -63,7 +63,7 @@ As you can see, there some values which begin with `Your`.
 _YourDomain_
 
 The domain where your frontend (see step 3) should run.
-(This is important to allow Cross-Origin-Requests)
+(This is important to allow Cross-Origin-Requests)  
 Example: `http://example.com`
 
 _YourRconPassword_
@@ -81,20 +81,20 @@ Example: `55:7e:14:58:2a:be:66:67:48:e8:9e:e0:71:2d:b3:73`
 _YourSnapshotName_
 
 The name of your snapshot of the GMod server.  
-If you don't have a snapshot, read [Prepare a GMod server](https://github.com/LukWebsForge/StartMyGame/wiki/Prepare-a-GMod-server).
+If you don't have a snapshot, read [Prepare a GMod server](https://github.com/LukWebsForge/StartMyGame/wiki/Prepare-a-GMod-server).  
 Example: `ubuntu-ttt-1vcpu-1gb-fra1`
 
 _YourDigitalOceanToken_
 
 The api token for your DigitalOcean account.  
 Get it under the tab [API](https://cloud.digitalocean.com/account/api/tokens?i=5a857e) and click generate new token.  
-Don't publish it anywhere.
+Don't publish it anywhere.  
 Example: `NqESa96oRnHg3qD7BN2qoBQ68igMBGXsS69sBNhvN3EqwoW7woSvXkn8FpvHKQtH`
 
 _YourHetznerOceanToken_
 
 The api token for your Hetzner account.  
-Go into your project, click on 'Zugänge' and 'API-Tokens' and generate a new one
+Go into your project, click on 'Zugänge' and 'API-Tokens' and generate a new one  
 Example: `NqESa96oRnHg3qD7BN2qoBQ68igMBGXsS69sBNhvN3EqwoW7woSvXkn8FpvHKQtH`
 
 > That's it, you are ready to go!
