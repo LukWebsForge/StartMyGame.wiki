@@ -17,4 +17,4 @@ Shutdown the server and create a snapshot.
 #### 5. Deletion
 If you want, you can now delete the server as you've got the snapshot.
 
-Now you can _setup the application_
+Now you can [setup the application](https://github.com/LukWebsForge/StartMyGame/wiki/Setup-the-application)
